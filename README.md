@@ -12,6 +12,7 @@ I'm a passionate **Software Engineering Undergraduate** at SLIIT with a love for
 - 👯 I'm looking to collaborate on **Open Source Projects and Innovative Web Applications**
 - 📫 How to reach me: **kaveeshamuthunilmi@gmail.com**
 - ⚡ I love exploring new technologies and sharing knowledge with others!
+- 🌐 Explore my projects and learn more about me on my https://kaveesha0107.github.io/my-portfolio/.
 
 ## 🛠️ Languages & Tools 
 
